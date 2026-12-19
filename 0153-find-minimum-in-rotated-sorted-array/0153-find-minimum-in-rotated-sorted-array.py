@@ -9,7 +9,7 @@ class Solution(object):
         r=n-1
         while l<r:
             if nums[l]<nums[r]:
-                break
+                return nums[l]
             m=(l+r)//2
             if nums[l]<=nums[m]:
                 l=m+1

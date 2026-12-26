@@ -39,6 +39,7 @@
 | [2149-rearrange-array-elements-by-sign](https://github.com/Nithin-Kumar-Y/leetcode_solutions/tree/main/2149-rearrange-array-elements-by-sign/) | Medium |
 | [3364-minimum-positive-sum-subarray](https://github.com/Nithin-Kumar-Y/leetcode_solutions/tree/main/3364-minimum-positive-sum-subarray/) | Easy |
 | [3483-unique-3-digit-even-numbers](https://github.com/Nithin-Kumar-Y/leetcode_solutions/tree/main/3483-unique-3-digit-even-numbers/) | Easy |
+| [3842-toggle-light-bulbs](https://github.com/Nithin-Kumar-Y/leetcode_solutions/tree/main/3842-toggle-light-bulbs/) | Easy |
 | [3875-construct-uniform-parity-array-i](https://github.com/Nithin-Kumar-Y/leetcode_solutions/tree/main/3875-construct-uniform-parity-array-i/) | Easy |
 | [3876-construct-uniform-parity-array-ii](https://github.com/Nithin-Kumar-Y/leetcode_solutions/tree/main/3876-construct-uniform-parity-array-ii/) | Medium |
 | [3903-smallest-stable-index-i](https://github.com/Nithin-Kumar-Y/leetcode_solutions/tree/main/3903-smallest-stable-index-i/) | Easy |
@@ -59,6 +60,7 @@
 | [0992-subarrays-with-k-different-integers](https://github.com/Nithin-Kumar-Y/leetcode_solutions/tree/main/0992-subarrays-with-k-different-integers/) | Hard |
 | [1358-number-of-substrings-containing-all-three-characters](https://github.com/Nithin-Kumar-Y/leetcode_solutions/tree/main/1358-number-of-substrings-containing-all-three-characters/) | Medium |
 | [3483-unique-3-digit-even-numbers](https://github.com/Nithin-Kumar-Y/leetcode_solutions/tree/main/3483-unique-3-digit-even-numbers/) | Easy |
+| [3842-toggle-light-bulbs](https://github.com/Nithin-Kumar-Y/leetcode_solutions/tree/main/3842-toggle-light-bulbs/) | Easy |
 ## Two Pointers
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -136,6 +138,7 @@
 | [0088-merge-sorted-array](https://github.com/Nithin-Kumar-Y/leetcode_solutions/tree/main/0088-merge-sorted-array/) | Easy |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/Nithin-Kumar-Y/leetcode_solutions/tree/main/1385-find-the-distance-value-between-two-arrays/) | Easy |
 | [2089-find-target-indices-after-sorting-array](https://github.com/Nithin-Kumar-Y/leetcode_solutions/tree/main/2089-find-target-indices-after-sorting-array/) | Easy |
+| [3842-toggle-light-bulbs](https://github.com/Nithin-Kumar-Y/leetcode_solutions/tree/main/3842-toggle-light-bulbs/) | Easy |
 ## Recursion
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -159,6 +162,7 @@
 | [0735-asteroid-collision](https://github.com/Nithin-Kumar-Y/leetcode_solutions/tree/main/0735-asteroid-collision/) | Medium |
 | [2149-rearrange-array-elements-by-sign](https://github.com/Nithin-Kumar-Y/leetcode_solutions/tree/main/2149-rearrange-array-elements-by-sign/) | Medium |
 | [3498-reverse-degree-of-a-string](https://github.com/Nithin-Kumar-Y/leetcode_solutions/tree/main/3498-reverse-degree-of-a-string/) | Easy |
+| [3842-toggle-light-bulbs](https://github.com/Nithin-Kumar-Y/leetcode_solutions/tree/main/3842-toggle-light-bulbs/) | Easy |
 ## Combinatorics
 | Problem Name | Difficulty |
 | ------- | ------- |

@@ -10,6 +10,4 @@ class Solution(object):
                 seen.remove(i)
             else:
                 seen.add(i)
-        seen = list(seen)
-        seen.sort()
-        return seen
+        return sorted(seen)
